@@ -1,6 +1,6 @@
 # Florencia Aranda
 
-**Business Systems Analysis · Process Architecture · Digital Transformation**
+**Business Systems Analysis · Business Process Design · Digital Transformation**
 
 Bridging the gap between business needs and digital solutions.
 
@@ -36,7 +36,7 @@ The demonstration uses synthetic data and does not claim realized customer savin
 
 [Explore the case study through my portfolio](https://florenciaaranda.github.io/)
 
-## Areas of expertise
+## Skills and applied experience
 
 Business process analysis · Functional requirements · Process modeling · Logical data modeling · ERP workflows · Business intelligence · Prototyping · Requirements traceability
 
